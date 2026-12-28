@@ -40,12 +40,12 @@ PAGES = [
         "section": "salary",
         "hero": True,
         "name": "8th Pay Commission Salary Calculator",
-        "title": "8th Pay Commission Salary Calculator 2026: New Salary & In-Hand Pay",
-        "description": "Check your 8th Pay Commission salary: new basic pay, DA, HRA, TA, NPS, tax and in-hand pay at any fitment factor, side by side with your 7th CPC salary. Free, Hindi & English.",
+        "title": "8th Pay Commission Salary Calculator 2026: Your New Salary",
+        "description": "Enter your pay level and basic pay to see your 8th CPC basic, DA, HRA and in-hand pay at fitment 1.92 to 2.86. Level 1: ₹18,000 becomes ₹34,560 at 1.92.",
         "hi": {
             "name": "8वां वेतन आयोग सैलरी कैलकुलेटर",
-            "title": "8वां वेतन आयोग सैलरी कैलकुलेटर 2026: नई सैलरी और इन-हैंड वेतन",
-            "description": "8वें वेतन आयोग में अपनी सैलरी देखें: किसी भी फिटमेंट फैक्टर पर नई बेसिक पे, DA, HRA, TA, NPS, टैक्स और इन-हैंड वेतन, 7वें CPC की सैलरी के साथ तुलना। मुफ़्त, हिंदी और अंग्रेज़ी में।",
+            "title": "8वां वेतन आयोग सैलरी कैलकुलेटर 2026: आपकी नई सैलरी कितनी होगी?",
+            "description": "अपना पे लेवल और बेसिक पे डालें, 1.92 से 2.86 फिटमेंट पर 8वें CPC की नई बेसिक, DA, HRA और इन-हैंड सैलरी देखें। लेवल 1: ₹18,000 से ₹34,560 (1.92 पर)।",
         },
     },
     {
@@ -56,8 +56,8 @@ PAGES = [
         "description": "Full 7th CPC pay matrix for all pay levels 1–18 with projected 8th Pay Commission basic pay at any fitment factor, plus fitment factor history.",
         "hi": {
             "name": "7वें और 8वें CPC का पे मैट्रिक्स",
-            "title": "7वें और 8वें वेतन आयोग का पे मैट्रिक्स (लेवल 1–18)",
-            "description": "सभी पे लेवल 1–18 का पूरा 7वें CPC पे मैट्रिक्स, किसी भी फिटमेंट फैक्टर पर 8वें वेतन आयोग की अनुमानित बेसिक पे के साथ।",
+            "title": "7वें वेतन आयोग का पे मैट्रिक्स 2026: लेवल 1–18 पूरी टेबल",
+            "description": "7वें CPC पे मैट्रिक्स की पूरी टेबल: लेवल 1 (₹18,000) से लेवल 18 (₹2,50,000) तक हर सेल, और किसी भी फिटमेंट फैक्टर पर 8वें वेतन आयोग में आपकी नई बेसिक पे।",
         },
     },
     {
@@ -129,7 +129,7 @@ PAGES = [
         "description": "8th Pay Commission fitment factor: every estimate so far (1.83 to 2.86), a calculator for any factor, the new basic pay for all 18 levels and the real hike after DA merges.",
         "hi": {
             "name": "8वें वेतन आयोग का फिटमेंट फैक्टर",
-            "title": "8वें वेतन आयोग का फिटमेंट फैक्टर 2026: 1.92 से 2.86, लेवल अनुसार वेतन",
+            "title": "8वें वेतन आयोग का फिटमेंट फैक्टर कितना होगा? 1.92 से 2.86",
             "description": "8वें वेतन आयोग का फिटमेंट फैक्टर: अब तक के सभी अनुमान (1.83 से 2.86), किसी भी फैक्टर का कैलकुलेटर, सभी 18 लेवल की नई बेसिक पे और DA मिलने के बाद असली बढ़ोतरी।",
         },
     },
@@ -142,8 +142,8 @@ PAGES = [
         "description": "How much will your salary go up in the 8th Pay Commission? Monthly and yearly hike for pay levels 1 to 18 at fitment factors 1.83 to 2.86, after DA merges into basic pay.",
         "hi": {
             "name": "8वें वेतन आयोग में सैलरी बढ़ोतरी",
-            "title": "8वें वेतन आयोग में सैलरी बढ़ोतरी: हर लेवल का इज़ाफ़ा (टेबल)",
-            "description": "8वें वेतन आयोग में आपकी सैलरी कितनी बढ़ेगी? पे लेवल 1 से 18 की मासिक और सालाना बढ़ोतरी, फिटमेंट फैक्टर 1.83 से 2.86 पर, DA के बेसिक में मिलने के बाद।",
+            "title": "8वें वेतन आयोग में कितनी बढ़ेगी सैलरी? लेवल 1–18 की टेबल",
+            "description": "8वें वेतन आयोग में लेवल 1 से 18 तक हर महीने और सालाना कितनी सैलरी बढ़ेगी: 1.83 से 2.86 फिटमेंट पर पूरी टेबल, 63% DA बेसिक में मिलने के बाद की असली बढ़ोतरी।",
         },
     },
     {
@@ -156,6 +156,18 @@ PAGES = [
             "name": "7वां वेतन आयोग",
             "title": "7वां वेतन आयोग: पे मैट्रिक्स, DA, फिटमेंट 2.57 और सैलरी",
             "description": "7वां केंद्रीय वेतन आयोग एक पेज में: पे लेवल और शुरुआती वेतन, फिटमेंट फैक्टर 2.57, न्यूनतम ₹18,000, DA और HRA दरें, और सैलरी कैलकुलेटर।",
+        },
+    },
+    {
+        "path": "about/",
+        "section": "about",
+        "name": "About 8th CPC Pay: How We Calculate & Our Sources",
+        "title": "About 8th CPC Pay: How We Calculate & Our Sources",
+        "description": "Who runs 8th CPC Pay, where our pay, DA and allowance rates come from, how the calculators work, how we check news, and how to report a mistake.",
+        "hi": {
+            "name": "8th CPC Pay के बारे में: गणना का तरीका और स्रोत",
+            "title": "8th CPC Pay के बारे में: गणना का तरीका और हमारे स्रोत",
+            "description": "8th CPC Pay कौन चलाता है, वेतन, DA और भत्तों की दरें कहाँ से आती हैं, कैलकुलेटर कैसे काम करते हैं, ख़बरें कैसे जाँची जाती हैं और ग़लती कैसे बताएँ।",
         },
     },
 ]
@@ -805,8 +817,27 @@ def section_tool(tool, lang):
     return markup
 
 
-SECTION_BUILDERS = {"cpc7": section_cpc7, "fitment": section_fitment, "hike": section_hike, "guides": section_guides}
 NEWS = load_news()
+
+
+def section_about(lang):
+    checked = news_month(NEWS["last_checked"], lang)
+    return f"""    <section id="tab-about" class="tab-panel space-y-5">
+      <div class="{CARD}">
+        <h1 class="font-serif-display text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">{t(lang, "About 8th CPC Pay", "8th CPC Pay के बारे में")}</h1>
+        <p class="text-base text-slate-600 max-w-3xl">{t(lang, "Free salary, pension and allowance calculators for central government employees and pensioners, with every rate taken from a government order.", "केंद्रीय सरकारी कर्मचारियों और पेंशनरों के लिए मुफ़्त सैलरी, पेंशन और भत्ता कैलकुलेटर, जिनकी हर दर किसी सरकारी आदेश से ली गई है।")}</p>
+        {fact_cards([
+            (t(lang, "Rates and news last checked", "दरें और ख़बरें आख़िरी बार जाँची गईं"), checked),
+            (t(lang, "Current DA", "मौजूदा DA"), f"{DA_NOW}%"),
+            (t(lang, "Cost", "शुल्क"), t(lang, "Free, no sign-up", "मुफ़्त, बिना साइन-अप")),
+        ])}
+      </div>
+    </section>
+"""
+
+
+SECTION_BUILDERS = {"cpc7": section_cpc7, "fitment": section_fitment, "hike": section_hike, "guides": section_guides,
+                    "about": section_about}
 
 
 # ---------------------------------------------------------------------------
@@ -861,7 +892,8 @@ def site_links(lang):
             (t(lang, "Arrears & DA arrears", "एरियर और DA एरियर"), "arrears-allowances/"),
             (t(lang, "UPS / NPS pension", "UPS / NPS पेंशन"), "pension/"),
             (t(lang, "Income tax 2026-27", "इनकम टैक्स 2026-27"), "income-tax/"),
-            (t(lang, "All 46 calculators", "सभी 46 कैलकुलेटर"), "tools/")]
+            (t(lang, "All 46 calculators", "सभी 46 कैलकुलेटर"), "tools/"),
+            (t(lang, "About us & our sources", "हमारे बारे में और स्रोत"), "about/")]
     cpc = [(t(lang, "8th Pay Commission news", "8वां वेतन आयोग ख़बर"), "8th-pay-commission/"),
            (t(lang, "8th CPC fitment factor", "8वें CPC का फिटमेंट फैक्टर"), "8th-pay-commission/fitment-factor/"),
            (t(lang, "8th CPC salary hike", "8वें CPC में सैलरी बढ़ोतरी"), "8th-pay-commission/salary-hike/"),
@@ -881,7 +913,9 @@ def site_links(lang):
             + col(t(lang, "Pay commission", "वेतन आयोग"), cpc)
             + col(t(lang, "Popular calculators", "लोकप्रिय कैलकुलेटर"), popular[:half])
             + col("&nbsp;", popular[half:])
-            + "</nav>")
+            + "</nav>"
+            + f'<p class="text-xs text-slate-500 pb-2">{t(lang, "Rates and news last checked", "दरें और ख़बरें आख़िरी बार जाँची गईं")}: {news_date(NEWS["last_checked"], lang)}. '
+            + f'<a class="underline hover:text-white" href="{{{{ROOT}}}}about/">{t(lang, "How we calculate and where our figures come from", "हम कैसे गणना करते हैं और आंकड़े कहाँ से आते हैं")}</a>.</p>')
 
 
 def contact_block(lang, page_path):
@@ -949,7 +983,13 @@ def nav_links(markup):
 
 def json_ld(page, faqs, lang):
     url = page_url(page["path"], lang)
-    graph = [{
+    if page.get("section") == "about":
+        graph = [{"@type": "AboutPage", "@id": url + "#page", "name": page["name"], "url": url,
+                  "description": page["description"], "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
+                  "dateModified": NEWS["last_checked"], "publisher": {"@id": SITE_URL + "#organization"}}]
+    else:
+        graph = None
+    graph = graph or [{
         "@type": "WebApplication",
         "@id": url + "#app",
         "name": page["name"],
@@ -1063,8 +1103,8 @@ def tool_pages():
             "description": seo["description"],
             "hi": {
                 "name": tool["title"]["hi"],
-                "title": f'{tool["title"]["hi"]} | 8th CPC Pay',
-                "description": tool["desc"]["hi"],
+                "title": seo.get("hi_title") or f'{tool["title"]["hi"]} | 8th CPC Pay',
+                "description": seo.get("hi_description") or tool["desc"]["hi"],
             },
         })
     return pages

@@ -363,9 +363,9 @@ SEO = {
         "description": ("CAPF salary by rank for BSF, CRPF, CISF, ITBP, SSB: pay level, basic pay, gross with DA 63%, risk & hardship allowance, ration money and 8th CPC estimate.",
                         "BSF, CRPF, CISF, ITBP, SSB में रैंक के अनुसार वेतन: पे लेवल, बेसिक, 63% DA के साथ ग्रॉस, रिस्क-हार्डशिप भत्ता, राशन मनी और 8वें CPC का अनुमान।")},
     "agniveer_defence": {
-        "title": ("Agniveer Salary & Army Pay Scale 2026 (Sepoy to General)", "अग्निवीर वेतन और सेना वेतनमान 2026 (सिपाही से जनरल)"),
-        "description": ("Agniveer pay year 1 to 4, in-hand and Seva Nidhi (₹11.71 lakh), plus Army pay scale for every rank with MSP, DA 63% and the 8th CPC estimate.",
-                        "अग्निवीर का साल 1 से 4 तक वेतन, हाथ में और सेवा निधि (₹11.71 लाख), साथ में हर रैंक का सेना वेतनमान, MSP, 63% DA और 8वें CPC का अनुमान।")},
+        "title": ("Agniveer Salary 2026: ₹30,000–₹40,000, In-Hand & Seva Nidhi", "अग्निवीर सैलरी 2026: ₹30,000–₹40,000, हाथ में वेतन और सेवा निधि"),
+        "description": ("Agniveer salary year 1 to 4 (₹30,000 to ₹40,000), in-hand ₹21,000 to ₹28,000, Seva Nidhi of about ₹11.71 lakh, plus Army pay for every rank with MSP.",
+                        "अग्निवीर का साल 1 से 4 तक वेतन (₹30,000 से ₹40,000), हाथ में ₹21,000 से ₹28,000, लगभग ₹11.71 लाख सेवा निधि, साथ में MSP सहित हर रैंक का सेना वेतन।")},
     "railway_hub_suite": {
         "title": ("Railway Salary 2026: Pay Level of Every Post & 8th CPC", "रेलवे वेतन 2026: हर पद का पे लेवल और 8वां CPC"),
         "description": ("Railway salary by post: Group D, ALP, clerk, Station Master, JE, SSE pay level and gross with DA 63%, running allowance, PLB bonus and 8th CPC estimate.",

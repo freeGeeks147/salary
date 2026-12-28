@@ -1,10 +1,12 @@
 {
-  "_comment": "One page per micro-tool at /tools/<slug>/. title <= 60 chars, description <= 155 chars. intro and faqs are optional; tool details (inputs, rule) come from assets/js/app.js.",
+  "_comment": "One page per micro-tool at /tools/<slug>/. title <= 60 chars, description <= 155 chars. intro and faqs are optional; tool details (inputs, rule) come from assets/js/app.js. hi_title and hi_description are optional; without them the Hindi page uses the tool's Hindi name and summary.",
   "ta_calculator_guide": {
     "slug": "transport-allowance-calculator",
-    "title": "Transport Allowance (TA) Calculator 2026 | Govt Employees",
-    "description": "Calculate transport allowance (TA) and DA on TA for central govt employees by pay level, for higher TPTA cities and other cities, including the 2× Divyangjan rate.",
-    "intro": "Transport Allowance depends on your pay level and on whether you are posted in one of the 19 higher TPTA cities. Dearness Allowance is paid on top of TA at the current DA rate."
+    "title": "Transport Allowance Calculator 2026: ₹1,350 to ₹7,200 + DA",
+    "description": "Transport allowance (TA) by pay level: ₹1,350, ₹3,600 or ₹7,200 in higher TPTA cities, lower rates elsewhere, plus DA on TA at 63% and the 2× Divyangjan rate.",
+    "intro": "Transport Allowance depends on your pay level and on whether you are posted in one of the 19 higher TPTA cities. Dearness Allowance is paid on top of TA at the current DA rate.",
+    "hi_title": "ट्रांसपोर्ट भत्ता कैलकुलेटर 2026: ₹1,350 से ₹7,200 + DA",
+    "hi_description": "पे लेवल के अनुसार ट्रांसपोर्ट भत्ता (TA): बड़े TPTA शहरों में ₹1,350, ₹3,600 या ₹7,200, बाकी शहरों में कम दर, साथ में 63% DA और दिव्यांगजन के लिए 2× दर।"
   },
   "city_class_guide": {
     "slug": "hra-city-classification-x-y-z",
@@ -110,8 +112,10 @@
   },
   "cghs_ward_card": {
     "slug": "cghs-contribution-ward-entitlement",
-    "title": "CGHS Contribution & Ward Entitlement by Pay Level (2026)",
-    "description": "Monthly CGHS contribution and hospital ward entitlement (general, semi-private, private) by pay level, plus the one-time lifetime card for pensioners."
+    "title": "CGHS Contribution 2026: ₹250 to ₹1,000 & Ward by Pay Level",
+    "description": "CGHS monthly contribution by pay level (₹250, ₹450, ₹650, ₹1,000), your hospital ward (general, semi-private, private) and the pensioner lifetime card fee.",
+    "hi_title": "CGHS अंशदान 2026: ₹250 से ₹1,000 और पे लेवल के अनुसार वार्ड",
+    "hi_description": "पे लेवल के अनुसार CGHS मासिक अंशदान (₹250, ₹450, ₹650, ₹1,000), अस्पताल में आपका वार्ड (जनरल, सेमी-प्राइवेट, प्राइवेट) और पेंशनर के आजीवन कार्ड का शुल्क।"
   },
   "cgegis_insurance": {
     "slug": "cgegis-calculator",
@@ -138,7 +142,9 @@
   "family_pension_80plus": {
     "slug": "family-pension-calculator",
     "title": "Family Pension Calculator – 50% / 30% & Age 80+",
-    "description": "Calculate enhanced (50%) and ordinary (30%) family pension under CCS Pension Rules 2021, and the additional pension for pensioners aged 80 and above."
+    "description": "Calculate enhanced (50%) and ordinary (30%) family pension under CCS Pension Rules 2021, and the additional pension for pensioners aged 80 and above.",
+    "hi_title": "फैमिली पेंशन कैलकुलेटर 2026: 50% / 30% और 80+ अतिरिक्त पेंशन",
+    "hi_description": "कर्मचारी या पेंशनर की मृत्यु के बाद परिवार को कितनी पेंशन मिलेगी: CCS पेंशन नियम 2021 से बढ़ी हुई (50%) और सामान्य (30%) दर, और 80 वर्ष के बाद अतिरिक्त पेंशन।"
   },
   "death_benefits_nps_opt": {
     "slug": "death-benefits-calculator",
