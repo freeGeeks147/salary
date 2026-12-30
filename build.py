@@ -807,6 +807,12 @@ def section_tool(tool, lang):
                     lambda m: f'<h1 class="{m[1]}">{html.escape(tool["icon"] + " " + tool["title"][lang])}</h1>', markup, flags=re.S)
     markup = re.sub(r'<p class="([^"]*)" data-i18n="mt_hub_sub">.*?</p>',
                     lambda m: f'<p class="{m[1]}">{html.escape(tool["desc"][lang])}</p>', markup, flags=re.S)
+    # A calculator's page shows only that calculator. The search bar and the directory of all
+    # calculators stay on the tools page, so these pages don't repeat the same list.
+    markup = re.sub(r'\s*<!-- Search & Category Filter Chips -->.*?(?=\s*<!-- Master-Detail)', '', markup, count=1, flags=re.S)
+    markup = re.sub(r'\s*<!-- Directory Grid \(7 cols\) -->\s*<div [^>]*id="mt-cards-grid">.*?</div>', '', markup, count=1, flags=re.S)
+    markup = markup.replace('class="lg:col-span-5 bg-white rounded-2xl shadow-lg border-2 border-sky-500/30 overflow-hidden" id="mt-workbench-card"',
+                            'class="lg:col-span-12 max-w-3xl mx-auto w-full bg-white rounded-2xl shadow-lg border-2 border-sky-500/40 overflow-hidden" id="mt-workbench-card"')
     if not tool["uses_cpc"]:
         note = tool["pay_note"][lang] if tool["pay_note"] else t(lang, "This calculator does not depend on your central government pay.", "यह कैलकुलेटर आपके केंद्रीय सरकारी वेतन पर निर्भर नहीं है।")
         markup = markup.replace('id="mt-context-row" class="', 'id="mt-context-row" class="hidden ')

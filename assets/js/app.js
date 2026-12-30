@@ -1953,7 +1953,15 @@
     const cardsGrid = document.getElementById("mt-cards-grid");
     const wbCard = document.getElementById("mt-workbench-card");
     const focusFooter = document.getElementById("mt-focus-footer");
-    if (!cardsGrid || !wbCard) return;
+    if (!wbCard) return;
+    if (!cardsGrid) {
+      // A calculator's own page has no directory (build.py leaves it out): the full list
+      // lives on the tools page.
+      if (!isSingleToolFocus) { window.location.href = pageUrl("tab-microtools"); return; }
+      wbCard.className = "lg:col-span-12 max-w-3xl mx-auto w-full bg-white rounded-2xl shadow-lg border-2 border-sky-500/40 overflow-hidden";
+      if (focusFooter) focusFooter.classList.remove("hidden");
+      return;
+    }
 
     if (isSingleToolFocus) {
       if (searchBar) searchBar.classList.add("hidden");
@@ -4411,11 +4419,15 @@
     const grid = document.getElementById("mt-cards-grid");
     const countBadge = byId("mt-count-badge");
     const ctxSummary = document.getElementById("mt-context-summary");
-    if (!grid) return;
 
     const ctx = getMtContext();
     if (ctxSummary) {
       ctxSummary.textContent = `Level ${ctx.levelId} · 7th Basic: ${formatINR(ctx.basic7th)} → 8th Basic: ${formatINR(ctx.basic8th)} (${ctx.fitment.toFixed(2)}×)`;
+    }
+    // Calculator pages have no directory grid; only the open calculator is drawn.
+    if (!grid) {
+      if (document.getElementById("mt-workbench-card")) renderActiveMicroToolWorkbench();
+      return;
     }
 
     const q = mtState.searchQuery.trim().toLowerCase();
